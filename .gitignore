@@ -1,0 +1,13 @@
+node_modules/
+dist/
+# assets/ is intentionally tracked so remote sync can fetch skills_index.json
+# and individual SKILL.md files from raw.githubusercontent.com
+out/
+test-out/
+*.vsix
+.vscode-test/
+npm-debug.log*
+
+# Auto-generated skills catalog (re-created by the extension on each remote sync)
+.agent/skills-catalog.md
+.agent/skills/
